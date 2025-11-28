@@ -1,0 +1,48 @@
+<!-- Autores:
+Milene Miuki Kawamura RGM11241202512
+Marco Gregório Santos Camargo RGM11231103560
+Samuel Henrique Barbosa Pereira RGM11241103594-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cadastro de Leitor</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+        <link href="style_geral/geral.css" rel="stylesheet" type="text/css"/>           
+    </head>
+    <body>
+        <div class="container">
+            <h2>Cadastrar Novo Leitor</h2>
+            
+            <form action="leitor_proc_cad.jsp" method="post">
+                
+                <div class="form-group">
+                    <label for="id">ID do Leitor:</label>
+                    <input type="number" id="id" name="id" required placeholder="Digite o ID do leitor.">
+                </div>
+
+                <div class="form-group">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="buttons form-actions">
+                    <button type="submit" class="submit-btn">Cadastrar Leitor</button>
+                    <button type="reset" class="reset-btn">Limpar Campos</button>
+                </div>
+            </form>
+            
+            <hr class="separator">
+
+            <a href="index.html" class="menu-link">Voltar ao Menu Principal</a>
+        </div>
+    </body>
+</html>

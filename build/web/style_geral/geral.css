@@ -1,0 +1,128 @@
+/*Autores:
+Milene Miuki Kawamura RGM11241202512
+Marco Gregório Santos Camargo RGM11231103560
+Samuel Henrique Barbosa Pereira RGM11241103594*/
+
+/* 1. ESTILO DO CORPO DA PÁGINA E FONTES */
+body {
+    /* Fundo azul claro (AliceBlue) */
+    background-color: #add8e6; 
+    
+    /* Configuração de Fonte Global (Baseado no seu HTML) */
+    font-family: 'Roboto', sans-serif;
+    color: #333; 
+    line-height: 1.6;
+    
+    /* Padding para afastar o card das bordas da tela */
+    padding: 50px 20px; 
+    margin: 0;
+}
+/* 2. ESTILO DO CARD (DIV.CONTAINER) */
+.container {
+    /* Largura e Centralização */
+    max-width: 600px; /* Limita a largura do card */
+    margin: 0 auto; /* Centraliza o card na horizontal */
+    
+    /* Aparência do Card Branco */
+    background-color: #ffffff; /* Fundo branco */
+    padding: 40px; 
+    border-radius: 12px; 
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); /* Sombra para dar profundidade */
+    
+    /* Alinhamento base para a INDEX.HTML */
+    text-align: center; 
+}
+/* Garante que a imagem dentro do card seja centralizada */
+.container img {
+    display: block; 
+    margin: 0 auto 25px auto; 
+    max-width: 100%; 
+    height: auto;
+}
+/* Estilos de Títulos */
+h2 {
+    color: #0056b3; 
+    margin-bottom: 30px;
+    border-bottom: 2px solid #f0f8ff; 
+    padding-bottom: 10px;
+}
+h3 {
+    color: #333;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 30px 0;
+}
+/* 3. ESTILO DE FORMULÁRIO (CADASTRO, ALTERAÇÃO) */
+/* Garante que o texto dentro do FORM não seja centralizado, permitindo o alinhamento FLEX */
+.container form {
+    text-align: left; 
+    padding: 10px 0;
+}
+/* Regra principal: Agrupa o rótulo e o campo e os centraliza (Flexbox) */
+.form-group {
+    display: flex; 
+    align-items: center; /* Alinha verticalmente */
+    justify-content: center; /* Centraliza o grupo na tela */
+    margin-bottom: 15px; 
+}
+/* Estilo para o rótulo (Label) */
+.form-group label {
+    width: 150px; /* Largura fixa para alinhar os rótulos */
+    text-align: right; 
+    margin-right: 20px;
+    font-weight: bold;
+    white-space: nowrap; 
+}
+/* Estilo para os campos de entrada (Input) */
+.form-group input[type="text"], 
+.form-group input[type="number"],
+.form-group input[type="email"],
+.form-group select {
+    flex-grow: 1; 
+    max-width: 350px; 
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+/* 4. ESTILO DOS BOTÕES (MENU E FORMULÁRIO) E HOVER ZOOM */
+/* Estilo Base para todos os botões (links do menu e botões do formulário) */
+.main-menu-btn, .submit-btn, .reset-btn {
+    padding: 10px 25px;
+    margin: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none; /* Apenas para links (main-menu-btn) */
+    
+    /* TRANSITION CRÍTICA: Aplica a suavidade à cor e ao zoom (transform) */
+    transition: background-color 0.3s ease, transform 0.3s ease, color 0.3s ease; 
+}
+/* Estilos Padrão para os Botões do Formulário (Estado Normal) */
+.submit-btn {
+    background-color: #28a745; /* Verde */
+    color: white;
+}
+.reset-btn {
+    background-color: #dc3545; /* Vermelho */
+    color: white;
+}
+.main-menu-btn {
+    background-color: #007bff; /* Azul Padrão */
+    color: white;
+}
+.main-menu-btn:hover, .submit-btn:hover, .reset-btn:hover {
+    background-color: #ffc107; /* Amarelo */
+    transform: scale(1.05); /* Zoom de 5% */
+    color: #333; /* Texto escuro para contraste */
+}
+/* Centraliza os botões de submissão do formulário */
+.buttons.form-actions {
+    text-align: center; 
+    margin-top: 25px;
+}

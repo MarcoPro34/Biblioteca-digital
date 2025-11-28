@@ -1,0 +1,53 @@
+<!-- Autores:
+Milene Miuki Kawamura RGM11241202512
+Marco Gregório Santos Camargo RGM11231103560
+Samuel Henrique Barbosa Pereira RGM11241103594-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cadastro de Livro</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+        
+        <link href="style_geral/geral.css" rel="stylesheet" type="text/css"/>           
+    </head>
+    <body>
+        <div class="container">
+            <h2>Cadastrar Novo Livro</h2>
+            
+            <form action="livro_proc_cad.jsp" method="post">
+                <div class="form-group">
+                    <label for="titulo">Título:</label>
+                    <input type="text" id="titulo" name="titulo" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="autor">Autor:</label>
+                    <input type="text" id="autor" name="autor" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="ano">Ano de Publicação:</label>
+                    <input type="number" id="ano" name="ano" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="isbn">ISBN (Apenas números):</label>
+                    <input type="number" id="isbn" name="isbn" required>
+                </div>
+
+                <div class="buttons form-actions">
+                    <button type="submit" class="submit-btn">Cadastrar Livro</button>
+                    <button type="reset" class="reset-btn">Limpar Campos</button>
+                </div>
+            </form>
+            
+            <hr class="separator">
+
+            <a href="index.html" class="menu-link">Voltar ao Menu Principal</a>
+        </div>
+    </body>
+</html>

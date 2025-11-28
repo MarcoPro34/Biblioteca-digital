@@ -1,0 +1,38 @@
+<!-- Autores:
+Milene Miuki Kawamura RGM11241202512
+Marco Gregório Santos Camargo RGM11231103560
+Samuel Henrique Barbosa Pereira RGM11241103594-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Realizar Empréstimo</title>
+        <meta charset="UTF-8">
+        <link href="style_geral/geral.css" rel="stylesheet" type="text/css"/>
+    </head>
+    <body>
+        <div class="container">
+            <h2>Realizar Novo Empréstimo</h2>
+            <p>Informe o leitor e o livro para a transação:</p>
+            
+            <form method="post" action="emprestimo_proc_cad.jsp">
+                
+                <div class="form-group">
+                    <label>ID do Leitor:</label>
+                    <input type="number" name="idLeitor" required placeholder="Digite o ID do Leitor">
+                </div>
+                
+                <div class="form-group">
+                    <label>ISBN do Livro:</label>
+                    <input type="number" name="isbnLivro" required placeholder="Digite o ISBN do Livro">
+                </div>
+
+                <div class="buttons form-actions">
+                    <button type="submit" class="submit-btn">Realizar Empréstimo</button>
+                </div>                
+            </form>
+            
+            <br><a href="index.html" class="menu-link">Voltar ao Menu Principal</a>
+        </div>
+    </body>
+</html>

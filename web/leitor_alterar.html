@@ -1,0 +1,40 @@
+<!-- Autores:
+Milene Miuki Kawamura RGM11241202512
+Marco Gregório Santos Camargo RGM11231103560
+Samuel Henrique Barbosa Pereira RGM11241103594-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Alterar Leitor</title>
+        <meta charset="UTF-8">
+        <link href="style_geral/geral.css" rel="stylesheet" type="text/css"/>
+    </head>
+    <body>
+        <div class="container">
+            <h2>Alterar Dados do Leitor</h2>
+            <p>Informe o ID do leitor e os novos dados:</p>
+            <form method="post" action="leitor_proc_alterar.jsp">
+                <div class="form-group">
+                    <label>ID (Identificador):</label>
+                    <input type="number" name="id" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Novo Nome:</label>
+                    <input type="text" name="nome" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Novo E-mail:</label>
+                    <input type="email" name="email" required>
+                </div>
+               
+                <div class="buttons form-actions">
+                    <button type="submit" class="submit-btn">Alterar</button>
+                </div>                
+            </form>
+            <br><a href="index.html">Voltar</a>
+        </div>
+    </body>
+</html>

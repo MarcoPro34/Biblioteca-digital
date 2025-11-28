@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/src/java/model/DAO/LivroDAO.java</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/src/java/model/DAO/LeitorDAO.java</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/src/java/util/conexao.java</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/src/java/model/Leitor.java</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/src/java/model/Livro.java</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/index.html</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/leitor_alterar.html</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/livro_alterar.html</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/leitor_cad.html</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/livro_cad.html</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/leitor_cons_completa.jsp</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/leitor_excluir_listagem.jsp</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/leitor_proc_alterar.jsp</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/leitor_proc_cad.jsp</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/leitor_proc_exclui_rapido.jsp</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/livro_cons_completa.jsp</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/livro_excluir_listagem.jsp</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/livro_proc_alterar.jsp</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/livro_proc_cad.jsp</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/livro_proc_exclui_rapido.jsp</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/style_geral/geral.css</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/emprestimo_cad.html</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/emprestimo_proc_cad.jsp</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/src/java/model/Emprestimo.java</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/src/java/model/DAO/EmprestimoDAO.java</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/emprestimo_devolucao_listagem.jsp</file>
+            <file>file:/C:/Users/marco/OneDrive/Documentos/NetBeansProjects/Biblioteca/web/emprestimo_proc_devolucao.jsp</file>
+        </group>
+    </open-files>
+</project-private>
